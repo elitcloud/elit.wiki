@@ -1,5 +1,6 @@
 ## Initializer
 
+* [Mixed](http://mxnet.incubator.apache.org/api/python/optimization.html?highlight=mxnet.initializer.orthogonal#mxnet.initializer.Mixed)
 * [Zero](http://mxnet.incubator.apache.org/api/python/optimization.html?highlight=mxnet.initializer.orthogonal#mxnet.initializer.Zero)
 * [One](http://mxnet.incubator.apache.org/api/python/optimization.html?highlight=mxnet.initializer.orthogonal#mxnet.initializer.One)
 * [Constant](http://mxnet.incubator.apache.org/api/python/optimization.html?highlight=mxnet.initializer.orthogonal#mxnet.initializer.Constant)
@@ -11,7 +12,6 @@
 * [Bilinear](http://mxnet.incubator.apache.org/api/python/optimization.html?highlight=mxnet.initializer.orthogonal#mxnet.initializer.Bilinear)
 * [LSTMBias](http://mxnet.incubator.apache.org/api/python/optimization.html?highlight=mxnet.initializer.orthogonal#mxnet.initializer.LSTMBias)
 * [FusedRNN](http://mxnet.incubator.apache.org/api/python/optimization.html?highlight=mxnet.initializer.orthogonal#mxnet.initializer.FusedRNN)
-* [Mixed](http://mxnet.incubator.apache.org/api/python/optimization.html?highlight=mxnet.initializer.orthogonal#mxnet.initializer.Mixed)
 
 ## Optimizer
 
@@ -33,4 +33,19 @@
 * [L1Loss](http://mxnet.incubator.apache.org/api/python/gluon.html?highlight=softmaxcrossentropyloss#mxnet.gluon.loss.L1Loss)
 * [SoftmaxCrossEntropyLoss](http://mxnet.incubator.apache.org/api/python/gluon.html?highlight=softmaxcrossentropyloss#mxnet.gluon.loss.SoftmaxCrossEntropyLoss)
 * [KLDivLoss](http://mxnet.incubator.apache.org/api/python/gluon.html?highlight=softmaxcrossentropyloss#mxnet.gluon.loss.KLDivLoss)
+
+## Metric
+
+* [CompositeEvalMetric](http://mxnet.incubator.apache.org/api/python/model.html?highlight=accuracy#mxnet.metric.CompositeEvalMetric)
+* [Accuracy](http://mxnet.incubator.apache.org/api/python/model.html?highlight=accuracy#mxnet.metric.Accuracy)
+* [TopKAccuracy](http://mxnet.incubator.apache.org/api/python/model.html?highlight=accuracy#mxnet.metric.TopKAccuracy)
+* [F1](http://mxnet.incubator.apache.org/api/python/model.html?highlight=accuracy#mxnet.metric.F1)
+* [Perplexity](http://mxnet.incubator.apache.org/api/python/model.html?highlight=accuracy#mxnet.metric.Perplexity)
+* [MAE](http://mxnet.incubator.apache.org/api/python/model.html?highlight=accuracy#mxnet.metric.MAE)
+* [MSE](http://mxnet.incubator.apache.org/api/python/model.html?highlight=accuracy#mxnet.metric.MSE)
+* [RMSE](http://mxnet.incubator.apache.org/api/python/model.html?highlight=accuracy#mxnet.metric.RMSE)
+* [CrossEntropy](http://mxnet.incubator.apache.org/api/python/model.html?highlight=accuracy#mxnet.metric.CrossEntropy)
+* [PearsonCorrelation](http://mxnet.incubator.apache.org/api/python/model.html?highlight=accuracy#mxnet.metric.PearsonCorrelation)
+
+
 
