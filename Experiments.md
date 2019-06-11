@@ -16,8 +16,9 @@
 
 | Config                  | Accuracy | Speed |
 | ----------------------- | -------- | ----------------------- |
-| GluonFastText+Flair+CRF |  97.83   | 27907.81 sent/s |
+| GluonFastText+Flair+CRF |  97.83   | 28 sent/s |
 | GluonFastText+Flair     | -    |  |
 | GluonFastText+CRF       | -    |  |
-| GluonFastText          | 96.97    | 85713.62 sent/s |
+| GluonFastText (argmax) | 96.97    | 86 sent/s |
+| GluonFastText (viterbi) | 96.01    | 18 sent/s |
 
