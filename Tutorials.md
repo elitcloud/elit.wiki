@@ -6,7 +6,7 @@
 pip install elit
 pip3 uninstall mxnet-cu92 -y # Shall we rely on mxnet-cu92 instead of mxnet?
 pip3 uninstall mxnet -y
-pip3 install mxnet-cu92 -y
+pip3 install mxnet-cu92
 ```
 
 The current version (`elit 0.1.32`) works only on GPU, since the embedding interface `gluonnlp.embedding.create` throws `mxnet.base.MXNetError: [11:33:12] src/storage/storage.cc:143: Compile with USE_CUDA=1 to enable GPU usage` on CPU.
