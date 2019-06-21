@@ -29,7 +29,7 @@ Training API shares similar `train`  methods between components. However, each c
 ### POS
 
 ```python
-        tagger = FlairPOSTagger()
+        tagger = POSFlairTagger()
         trn_docs = conll_to_documents('train.tsv', headers={0: 'text', 1: 'pos'})
         dev_docs = conll_to_documents('train.tsv', headers={0: 'text', 1: 'pos'})
         model_path = './posmodel'
@@ -38,6 +38,9 @@ Training API shares similar `train`  methods between components. However, each c
 ```
 
 Write your own `conll_to_documents` if you have other formats else than `.tsv`.
+
+- To activate Flair embeddings, pass in `forward_language_model` and `backward_language_model`.
+- If GPU memory exhausted, pass in `embeddings_in_memory=False`. 
 
 ### NER
 
@@ -49,11 +52,12 @@ trn_docs = conll_to_documents('train.tsv', headers={0: 'text', 1: 'ner'})
 
 ### DEP
 
-Load your corpus to `Document` structure, then run the following code.
+Load your corpus to the `dep` field of `Document` structure, then run the following code.
 
 ```python
-parser.train(train_file=trn_docs,
-             dev_file=dev_docs,
+parser = BiaffineDepParser()
+parser.train(trn_docs=trn_docs,
+             dev_docs=dev_docs,
              save_dir=save_dir,
              pretrained_embeddings=('fasttext', 'crawl-300d-2M-subword'), word_dims=300)
 ```
@@ -61,3 +65,4 @@ parser.train(train_file=trn_docs,
 ### SDP
 
 Similar to DEP, except that semantic relations are loaded to the `'sdp'` field of `Document` structure.
+
