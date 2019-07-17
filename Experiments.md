@@ -22,3 +22,19 @@
 | GluonFastText (argmax) | 96.97    | 86 sent/s |
 | GluonFastText (viterbi) | 96.01    | 18 sent/s |
 
+## DEP
+
+### Our Data with Auto-Generated POS
+
+| Config            | UAS   | LAS   | Speed       |
+| ----------------- | ----- | ----- | ----------- |
+| Biaffine+Fasttext | 91.30 | 89.28 | 382 sents/s |
+
+## SDP
+
+### Our Data with Auto-Generated POS
+
+| Config            | UF    | LF    | Speed       |
+| ----------------- | ----- | ----- | ----------- |
+| Biaffine+Fasttext | 87.33 | 85.91 | 317 sents/s |
+
